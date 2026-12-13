@@ -1,0 +1,5 @@
+# robots.txt — Davidson Oliveira | Portfólio profissional
+User-agent: *
+Allow: /
+
+Sitemap: https://www.davidev.tec.br/sitemap.xml
