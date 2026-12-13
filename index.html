@@ -3,401 +3,259 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Davidson Oliveira — Portfólio | PCM, Python e Software</title>
-<meta name="description" content="Portfólio de Davidson Oliveira: projetos de PCM, Python, análise de dados, dashboards, automação e desenvolvimento web.">
-<meta property="og:title" content="Davidson Oliveira — Portfólio">
-<meta property="og:description" content="Projetos de PCM, Python, dados e software criados a partir da experiência real na manutenção industrial.">
+<title>Davidson Oliveira — Sites, Sistemas e Automação</title>
+<meta name="description" content="Sites profissionais, lojas virtuais, sistemas sob medida e automações para empresas e profissionais. Peça um orçamento pelo WhatsApp.">
+<meta property="og:title" content="Davidson Oliveira — Sites, Sistemas e Automação">
+<meta property="og:description" content="Presença digital profissional e ferramentas que facilitam o dia a dia do seu negócio.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="images/bg/bg.jpg">
+<meta property="og:image" content="images/portfolio/11.png">
 <link rel="icon" href="images/bg/logo1.png">
 <style>
-:root{
-  --ink:#0b1220;--ink2:#111c30;--paper:#f4f1ea;--white:#fff;
-  --teal:#00b8a9;--teal2:#007f76;--orange:#ff7a1a;--yellow:#ffc531;
-  --muted:#667085;--line:rgba(11,18,32,.13);--radius:26px;
-  --shadow:0 24px 60px rgba(11,18,32,.16)
-}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
-a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
-.wrap{width:min(1220px,calc(100% - 40px));margin:auto}
+:root{--ink:#0b1220;--ink2:#111c30;--paper:#f4f1ea;--teal:#00b8a9;--teal2:#007f76;--orange:#ff7a1a;--yellow:#ffc531;--muted:#667085;--line:rgba(11,18,32,.13);--shadow:0 24px 60px rgba(11,18,32,.16)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}.wrap{width:min(1220px,calc(100% - 40px));margin:auto}
 .skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:#fff;padding:10px 14px;z-index:99;border-radius:10px}
-/* header */
-header{position:fixed;inset:0 0 auto;z-index:50;background:rgba(11,18,32,.88);backdrop-filter:blur(16px);color:#fff;border-bottom:1px solid rgba(255,255,255,.1)}
-.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:-.02em}
-.brand img{width:44px;height:44px;object-fit:cover;border-radius:12px;background:#fff}
-.brand small{display:block;color:#9fb0c7;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
-.menu{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:750;color:#dbe5f3}
-.menu a:hover{color:var(--yellow)}
-.nav-cta{padding:11px 17px;border:1px solid rgba(255,255,255,.28);border-radius:999px;color:#fff!important}
-.menu-btn{display:none;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
-/* hero */
-.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 82% 12%,rgba(0,184,169,.34),transparent 34%),radial-gradient(circle at 12% 88%,rgba(255,122,26,.22),transparent 30%),linear-gradient(135deg,#08101f,#101d33 58%,#0a2c31);color:#fff;padding:142px 0 76px}
+header{position:fixed;inset:0 0 auto;z-index:50;background:rgba(11,18,32,.9);backdrop-filter:blur(16px);color:#fff;border-bottom:1px solid rgba(255,255,255,.1)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:900}
+.brand img{width:44px;height:44px;object-fit:cover;border-radius:12px;background:#fff}.brand small{display:block;color:#9fb0c7;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.menu{display:flex;align-items:center;gap:27px;font-size:14px;font-weight:750;color:#dbe5f3}.menu a:hover{color:var(--yellow)}
+.nav-cta{padding:11px 17px;border-radius:999px;background:var(--orange);color:#fff!important}.menu-btn{display:none;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 84% 10%,rgba(0,184,169,.34),transparent 34%),radial-gradient(circle at 10% 90%,rgba(255,122,26,.24),transparent 30%),linear-gradient(135deg,#08101f,#101d33 58%,#0a2c31);color:#fff;padding:142px 0 82px}
 .hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(to bottom,black,transparent 92%)}
 .hero-grid{position:relative;display:grid;grid-template-columns:1.02fr .98fr;gap:54px;align-items:center}
-.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 13px;border:1px solid rgba(255,255,255,.2);border-radius:999px;color:#c8f7f1;font-size:12px;font-weight:900;letter-spacing:.15em;text-transform:uppercase}
+.eyebrow{display:inline-flex;gap:9px;align-items:center;padding:8px 13px;border:1px solid rgba(255,255,255,.2);border-radius:999px;color:#c8f7f1;font-size:12px;font-weight:900;letter-spacing:.14em;text-transform:uppercase}
 .eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 6px rgba(0,184,169,.16)}
-h1{font-size:clamp(48px,7vw,88px);line-height:.96;letter-spacing:-.055em;margin:24px 0 22px}
-h1 .accent{color:var(--yellow)}h1 .teal{color:#38e1d2}
-.hero p{font-size:clamp(17px,2vw,21px);color:#c7d2e3;max-width:620px;margin:0}
-.hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:32px}
-.btn{display:inline-flex;align-items:center;gap:9px;padding:15px 22px;border-radius:999px;font-weight:900;border:1px solid transparent;transition:.2s}
-.btn:hover{transform:translateY(-2px)}
-.btn-primary{background:var(--orange);color:#fff;box-shadow:0 14px 34px rgba(255,122,26,.3)}
-.btn-ghost{border-color:rgba(255,255,255,.3);color:#fff;background:rgba(255,255,255,.05)}
-.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px;color:#aebdd2;font-size:13px;font-weight:750}
-.hero-meta span{padding:8px 11px;background:rgba(255,255,255,.07);border-radius:999px}
-/* dashboard visual */
-.showcase{position:relative;min-height:560px}
-.dash{position:absolute;inset:18px 54px auto 0;background:#f8fafc;color:var(--ink);border-radius:28px;padding:24px;box-shadow:0 34px 90px rgba(0,0,0,.42);transform:rotate(1.2deg)}
-.dash-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
-.dash-top b{font-size:18px;letter-spacing:-.02em}.dash-top span{font-size:11px;font-weight:900;color:var(--teal2);background:#d9f7f3;padding:7px 10px;border-radius:999px}
-.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.kpi{background:#fff;border:1px solid #e4e9f1;border-radius:18px;padding:15px}
-.kpi small{display:block;color:var(--muted);font-weight:800;font-size:11px;text-transform:uppercase;letter-spacing:.08em}
-.kpi strong{display:block;font-size:28px;letter-spacing:-.04em;margin:3px 0}
-.kpi em{font-style:normal;color:var(--teal2);font-weight:850;font-size:12px}
-.chart{margin-top:14px;background:var(--ink);border-radius:20px;padding:20px;color:#fff}
-.chart-head{display:flex;justify-content:space-between;color:#b9c6d9;font-size:12px;font-weight:850;margin-bottom:18px}
-.bars{height:150px;display:flex;align-items:flex-end;gap:12px;border-bottom:1px solid rgba(255,255,255,.18);padding:0 4px}
-.bars i{flex:1;border-radius:10px 10px 0 0;background:linear-gradient(var(--teal),#087f76)}
-.bars i:nth-child(3n){background:linear-gradient(var(--yellow),var(--orange))}
-.float-card{position:absolute;right:0;bottom:34px;width:255px;background:#fff;color:var(--ink);border-radius:22px;overflow:hidden;box-shadow:var(--shadow);transform:rotate(-2deg)}
-.float-card img{height:145px;width:100%;object-fit:cover}
-.float-card div{padding:15px 17px}.float-card b{display:block}.float-card span{color:var(--muted);font-size:13px}
-.float-tag{position:absolute;left:8px;bottom:92px;background:var(--yellow);color:#231600;font-weight:950;padding:13px 16px;border-radius:16px;box-shadow:var(--shadow);transform:rotate(-3deg)}
-/* marquee */
-.marquee{background:var(--yellow);overflow:hidden;padding:15px 0;border-block:2px solid var(--ink)}
-.marquee-track{display:flex;gap:34px;width:max-content;animation:move 26s linear infinite;font-weight:950;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
-@keyframes move{to{transform:translateX(-50%)}}
-section{padding:96px 0}
-.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}
-.kicker{color:var(--teal2);font-size:12px;font-weight:950;letter-spacing:.18em;text-transform:uppercase}
-h2{font-size:clamp(38px,5vw,64px);line-height:1;letter-spacing:-.045em;margin:12px 0 0}
-.section-head p{max-width:430px;color:var(--muted);font-size:17px;margin:0}
-/* featured */
-.cases{display:grid;gap:28px}
-.case{display:grid;grid-template-columns:1.08fr .92fr;background:#fff;border:1px solid var(--line);border-radius:34px;overflow:hidden;box-shadow:0 16px 44px rgba(11,18,32,.08)}
-.case:nth-child(even){grid-template-columns:.92fr 1.08fr}.case:nth-child(even) .case-visual{order:2}
-.case-visual{min-height:430px;position:relative;overflow:hidden;background:var(--ink);color:#fff;padding:34px}
-.case-visual:before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;right:-150px;top:-170px;background:rgba(0,184,169,.28)}
-.case-num{position:relative;font-size:76px;font-weight:950;letter-spacing:-.06em;color:rgba(255,255,255,.16);line-height:1}
-.mini-dash{position:relative;margin-top:28px;background:rgba(255,255,255,.96);color:var(--ink);border-radius:22px;padding:22px;box-shadow:var(--shadow)}
-.mini-dash h3{margin:0 0 16px;font-size:20px}
-.order{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-top:1px solid #e6ebf2;font-size:14px}
-.order b{white-space:nowrap}.status{font-weight:900;color:var(--teal2)}.status.warn{color:#d95d00}
-.code{position:relative;margin-top:30px;background:#07111f;border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:24px;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:15px;line-height:1.75;color:#c9f7f1;box-shadow:var(--shadow)}
-.code .y{color:var(--yellow)}.code .o{color:#ff9a55}.code .w{color:#fff}
-.metric-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
-.metric{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:20px;backdrop-filter:blur(8px)}
-.metric small{color:#b9c6d9;font-weight:850;text-transform:uppercase;letter-spacing:.08em}.metric strong{display:block;font-size:38px;letter-spacing:-.04em}.metric span{color:#38e1d2;font-weight:850}
-.case-body{padding:46px;display:flex;flex-direction:column;justify-content:center}
-.tag{align-self:flex-start;background:#e2f6f3;color:var(--teal2);font-size:12px;font-weight:950;letter-spacing:.1em;text-transform:uppercase;padding:8px 11px;border-radius:999px}
-.case h3{font-size:clamp(30px,3.4vw,44px);line-height:1.05;letter-spacing:-.035em;margin:18px 0 14px}
-.case p{color:var(--muted);font-size:17px;margin:0}
-.deliveries{display:grid;gap:10px;margin:24px 0;padding:0;list-style:none;font-weight:750}
-.deliveries li:before{content:"✓";display:inline-grid;place-items:center;width:24px;height:24px;margin-right:10px;border-radius:50%;background:#fff0e4;color:#c65300;font-weight:950}
-.case-links{display:flex;flex-wrap:wrap;gap:11px;margin-top:auto}
-.link-btn{padding:12px 17px;border-radius:999px;background:var(--ink);color:#fff;font-weight:900}
-.link-btn.light{background:#eef2f7;color:var(--ink)}
-/* gallery */
-.gallery-section{background:#fff}
-.filters{display:flex;flex-wrap:wrap;gap:10px;margin:-14px 0 30px}
-.filter{border:1px solid var(--line);background:#fff;border-radius:999px;padding:11px 17px;font:inherit;font-weight:900;cursor:pointer}
-.filter.active{background:var(--ink);color:#fff}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.project{position:relative;border-radius:26px;overflow:hidden;background:var(--ink);min-height:330px;isolation:isolate}
-.project img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:.45s}
-.project:hover img{transform:scale(1.06)}
-.project:after{content:"";position:absolute;inset:42% 0 0;background:linear-gradient(transparent,rgba(4,10,20,.94));z-index:1}
-.project-info{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:24px;color:#fff}
-.project-info small{color:var(--yellow);font-weight:950;letter-spacing:.12em;text-transform:uppercase}
-.project-info h3{font-size:26px;line-height:1.1;margin:7px 0 6px;letter-spacing:-.025em}
-.project-info p{margin:0;color:#d3deec;font-size:14px}
-.project-arrow{position:absolute;z-index:2;top:18px;right:18px;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:rgba(255,255,255,.92);font-weight:950}
-.project[hidden]{display:none}
-/* build */
-.build{background:var(--ink);color:#fff}
-.build .kicker{color:#38e1d2}.build .section-head p{color:#aebdd2}
-.build-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.build-card{min-height:300px;padding:28px;border:1px solid rgba(255,255,255,.14);border-radius:28px;background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));display:flex;flex-direction:column}
-.build-card .icon{width:58px;height:58px;display:grid;place-items:center;border-radius:18px;background:var(--yellow);color:var(--ink);font-size:24px;font-weight:950}
-.build-card:nth-child(2) .icon{background:#38e1d2}.build-card:nth-child(3) .icon{background:var(--orange);color:#fff}.build-card:nth-child(4) .icon{background:#fff}
-.build-card h3{font-size:25px;line-height:1.12;margin:52px 0 10px;letter-spacing:-.025em}
-.build-card p{color:#b9c6d9;margin:0}.build-card span{margin-top:auto;padding-top:24px;color:#fff;font-weight:850;font-size:13px}
-/* about */
-.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:58px;align-items:center}
-.about-photo{position:relative;border-radius:34px;overflow:hidden;min-height:560px;background:var(--ink)}
-.about-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.88}
-.about-photo:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(5,12,24,.95))}
-.about-caption{position:absolute;z-index:2;left:28px;right:28px;bottom:28px;color:#fff}
-.about-caption b{font-size:30px;display:block;line-height:1.1}.about-caption span{color:#c7d2e3}
-.about-copy p{font-size:19px;color:#46536a}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:32px 0}
-.stat{background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px}
-.stat strong{display:block;font-size:34px;letter-spacing:-.04em}.stat span{color:var(--muted);font-size:13px;font-weight:750}
-.journey{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:26px;border-top:2px solid var(--ink)}
-.journey div{padding:18px 14px 0 0;position:relative}
+h1{font-size:clamp(46px,6.6vw,82px);line-height:.98;letter-spacing:-.052em;margin:24px 0 22px}h1 .accent{color:var(--yellow)}h1 .teal{color:#38e1d2}
+.hero p{font-size:clamp(17px,2vw,21px);color:#c7d2e3;max-width:640px;margin:0}.hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:15px 22px;border-radius:999px;font-weight:900;border:1px solid transparent;transition:.2s}.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--orange);color:#fff;box-shadow:0 14px 34px rgba(255,122,26,.3)}.btn-ghost{border-color:rgba(255,255,255,.3);color:#fff;background:rgba(255,255,255,.05)}
+.hero-proof{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px;color:#dbe5f3;font-size:13px;font-weight:800}.hero-proof span{padding:9px 12px;background:rgba(255,255,255,.08);border-radius:999px}
+.collage{position:relative;min-height:560px}.browser{position:absolute;left:0;top:26px;width:82%;background:#fff;border-radius:24px;padding:12px;box-shadow:0 34px 90px rgba(0,0,0,.42);transform:rotate(-1.4deg)}
+.browser-bar{display:flex;gap:7px;padding:3px 4px 11px}.browser-bar i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.browser-bar i:nth-child(2){background:#febc2e}.browser-bar i:nth-child(3){background:#28c840}
+.browser img{height:330px;width:100%;object-fit:cover;border-radius:16px}.phone{position:absolute;right:0;bottom:28px;width:42%;background:#fff;border-radius:30px;padding:10px;box-shadow:var(--shadow);transform:rotate(2.4deg)}
+.phone img{height:300px;width:100%;object-fit:cover;border-radius:22px}.float-note{position:absolute;left:8px;bottom:54px;background:var(--yellow);color:#231600;font-weight:950;padding:14px 17px;border-radius:17px;box-shadow:var(--shadow);transform:rotate(-3deg)}
+.marquee{background:var(--yellow);overflow:hidden;padding:15px 0;border-block:2px solid var(--ink)}.marquee-track{display:flex;gap:34px;width:max-content;animation:move 28s linear infinite;font-weight:950;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap}@keyframes move{to{transform:translateX(-50%)}}
+section{padding:94px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}
+.kicker{color:var(--teal2);font-size:12px;font-weight:950;letter-spacing:.17em;text-transform:uppercase}h2{font-size:clamp(38px,5vw,62px);line-height:1;letter-spacing:-.045em;margin:12px 0 0}
+.section-head p{max-width:440px;color:var(--muted);font-size:17px;margin:0}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.service{background:#fff;border:1px solid var(--line);border-radius:28px;padding:30px;min-height:285px;display:flex;flex-direction:column}
+.service .icon{width:60px;height:60px;display:grid;place-items:center;border-radius:19px;background:#fff0e4;font-size:29px}.service:nth-child(2) .icon{background:#e2f6f3}.service:nth-child(3) .icon{background:#fff4cc}.service:nth-child(4) .icon{background:#e9efff}.service:nth-child(5) .icon{background:#ffe8ef}.service:nth-child(6) .icon{background:#e8f7df}
+.service h3{font-size:25px;line-height:1.12;letter-spacing:-.025em;margin:38px 0 10px}.service p{color:var(--muted);margin:0}.service span{margin-top:auto;padding-top:22px;font-weight:850;font-size:13px;color:var(--teal2)}
+.segments{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.segments span{background:var(--ink);color:#fff;border-radius:999px;padding:11px 15px;font-weight:850;font-size:13px}
+.works{background:#fff}.cases{display:grid;gap:28px}.case{display:grid;grid-template-columns:1.08fr .92fr;background:var(--paper);border:1px solid var(--line);border-radius:34px;overflow:hidden}
+.case:nth-child(even){grid-template-columns:.92fr 1.08fr}.case:nth-child(even) .case-img{order:2}.case-img{min-height:420px}.case-img img{width:100%;height:100%;object-fit:cover}
+.case-body{padding:46px;display:flex;flex-direction:column;justify-content:center}.tag{align-self:flex-start;background:#e2f6f3;color:var(--teal2);font-size:12px;font-weight:950;letter-spacing:.09em;text-transform:uppercase;padding:8px 11px;border-radius:999px}
+.case h3{font-size:clamp(30px,3.4vw,44px);line-height:1.05;letter-spacing:-.035em;margin:18px 0 14px}.case p{color:var(--muted);font-size:17px;margin:0}
+.deliveries{display:grid;gap:10px;margin:24px 0;padding:0;list-style:none;font-weight:750}.deliveries li:before{content:"✓";display:inline-grid;place-items:center;width:24px;height:24px;margin-right:10px;border-radius:50%;background:#fff0e4;color:#c65300;font-weight:950}
+.case-links{display:flex;flex-wrap:wrap;gap:11px;margin-top:auto}.link-btn{padding:12px 17px;border-radius:999px;background:var(--ink);color:#fff;font-weight:900}.link-btn.light{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:52px 0 28px}.filter{border:1px solid var(--line);background:#fff;border-radius:999px;padding:11px 17px;font:inherit;font-weight:900;cursor:pointer}.filter.active{background:var(--ink);color:#fff}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.project{position:relative;border-radius:26px;overflow:hidden;background:var(--ink);min-height:325px;isolation:isolate}
+.project img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:.45s}.project:hover img{transform:scale(1.06)}
+.project:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(4,10,20,.95));z-index:1}
+.project-info{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:24px;color:#fff}.project-info small{color:var(--yellow);font-weight:950;letter-spacing:.11em;text-transform:uppercase}
+.project-info h3{font-size:26px;line-height:1.1;margin:7px 0 6px}.project-info p{margin:0;color:#d3deec;font-size:14px}.project[hidden]{display:none}
+.process{background:var(--ink);color:#fff}.process .kicker{color:#38e1d2}.process .section-head p{color:#aebdd2}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.step{min-height:280px;padding:28px;border:1px solid rgba(255,255,255,.14);border-radius:28px;background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03))}
+.step b{font-size:52px;letter-spacing:-.05em;color:var(--yellow)}.step h3{font-size:24px;margin:42px 0 10px}.step p{color:#b9c6d9;margin:0}
+.quotes{background:#fff}.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.quote{padding:30px;border-radius:28px;background:var(--paper);border:1px solid var(--line)}
+.quote .mark{font-size:52px;line-height:.7;color:var(--orange);font-weight:950}.quote p{font-size:17px;color:#3d4a60}.quote footer{display:flex;align-items:center;gap:12px;margin-top:24px}
+.quote footer img{width:48px;height:48px;border-radius:50%;object-fit:cover;background:#fff}.quote footer b,.quote footer span{display:block}.quote footer span{color:var(--muted);font-size:13px}
+.industry{background:linear-gradient(135deg,#eef7f5,#fff7e8)}.industry-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.industry-card{background:#fff;border:1px solid var(--line);border-radius:28px;padding:30px}.industry-card small{color:var(--teal2);font-weight:950;letter-spacing:.1em;text-transform:uppercase}
+.industry-card h3{font-size:27px;line-height:1.12;margin:14px 0 10px}.industry-card p{color:var(--muted)}.industry-card a{font-weight:950;color:var(--teal2)}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:58px;align-items:center}.about-panel{position:relative;border-radius:34px;overflow:hidden;min-height:560px;background:radial-gradient(circle at 75% 15%,rgba(0,184,169,.45),transparent 35%),linear-gradient(145deg,#0b1220,#073f3b);color:#fff;padding:34px;display:flex;flex-direction:column}
+.about-panel img{width:92px;height:92px;object-fit:cover;border-radius:24px;background:#fff}.about-panel h3{font-size:42px;line-height:1.02;letter-spacing:-.04em;margin:auto 0 14px}.about-panel p{color:#c7d2e3;font-size:17px;margin:0}
+.about-copy p{font-size:19px;color:#46536a}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:32px 0}.stat{background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px}
+.stat strong{display:block;font-size:31px;letter-spacing:-.04em}.stat span{color:var(--muted);font-size:13px;font-weight:750}
+.journey{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink);margin-top:26px}.journey div{padding:18px 14px 0 0;position:relative}
 .journey div:before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--orange);border:3px solid var(--paper)}
-.journey b{display:block}.journey span{color:var(--muted);font-size:13px}
-.education{display:flex;flex-wrap:wrap;gap:9px;margin-top:28px}
-.education span{background:#fff;border:1px solid var(--line);padding:10px 13px;border-radius:999px;font-weight:800;font-size:13px}
-/* quotes + contact */
-.quotes{background:#fff}
-.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.quote{padding:30px;border-radius:28px;background:var(--paper);border:1px solid var(--line)}
-.quote .mark{font-size:52px;line-height:.7;color:var(--orange);font-weight:950}
-.quote p{font-size:17px;color:#3d4a60}.quote footer{display:flex;align-items:center;gap:12px;margin-top:24px}
-.quote footer img{width:48px;height:48px;border-radius:50%;object-fit:cover;background:#fff}
-.quote footer b,.quote footer span{display:block}.quote footer span{color:var(--muted);font-size:13px}
-.contact{padding:0 0 96px;background:#fff}
-.contact-box{position:relative;overflow:hidden;background:linear-gradient(135deg,#0b1220,#073f3b);color:#fff;border-radius:38px;padding:64px}
+.journey b{display:block}.journey span{color:var(--muted);font-size:13px}.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:28px}.chips span{background:#fff;border:1px solid var(--line);padding:10px 13px;border-radius:999px;font-weight:800;font-size:13px}
+.faq{background:#fff}.faq-list{display:grid;grid-template-columns:1fr 1fr;gap:18px}.faq-item{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:26px}.faq-item h3{margin:0 0 9px;font-size:21px}.faq-item p{color:var(--muted);margin:0}
+.contact{padding:0 0 96px;background:#fff}.contact-box{position:relative;overflow:hidden;background:linear-gradient(135deg,#0b1220,#073f3b);color:#fff;border-radius:38px;padding:64px}
 .contact-box:after{content:"";position:absolute;width:460px;height:460px;border-radius:50%;right:-170px;top:-230px;background:rgba(255,197,49,.22)}
-.contact-box h2{max-width:760px;position:relative;z-index:1}
-.contact-box p{position:relative;z-index:1;color:#c7d2e3;font-size:18px;max-width:650px}
-.contact-links{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.contact-links a{padding:14px 19px;border-radius:999px;background:#fff;color:var(--ink);font-weight:950}
-.contact-links a:first-child{background:var(--orange);color:#fff}
-footer.site{background:var(--ink);color:#aebdd2;padding:34px 0}
-.footer-row{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
-.footer-row b{color:#fff}.footer-links{display:flex;gap:22px;font-weight:800}
-@media(max-width:980px){
-  .hero-grid,.about-grid{grid-template-columns:1fr}.showcase{min-height:540px;max-width:680px}
-  .case,.case:nth-child(even){grid-template-columns:1fr}.case:nth-child(even) .case-visual{order:0}
-  .gallery{grid-template-columns:repeat(2,1fr)}.build-grid{grid-template-columns:repeat(2,1fr)}
-  .quote-grid{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:16px}
-}
-@media(max-width:720px){
-  .wrap{width:calc(100% - 28px)}section{padding:72px 0}
-  .menu{display:none;position:absolute;top:72px;left:14px;right:14px;padding:20px;background:var(--ink2);border-radius:20px;flex-direction:column;align-items:stretch}
-  .menu.open{display:flex}.menu-btn{display:block}.nav-cta{text-align:center}
-  .hero{padding-top:118px}.showcase{min-height:500px}.dash{inset:0 0 auto;padding:18px}
-  .kpis{grid-template-columns:1fr 1fr}.kpi:last-child{display:none}.bars{height:110px}
-  .float-card{width:215px;bottom:8px}.float-card img{height:105px}.float-tag{display:none}
-  .case-visual{min-height:auto;padding:26px}.case-body{padding:30px 24px}
-  .gallery,.build-grid{grid-template-columns:1fr}.project{min-height:300px}
-  .stats{grid-template-columns:1fr 1fr}.journey{grid-template-columns:1fr 1fr;gap:24px}
-  .about-photo{min-height:460px}.contact-box{padding:38px 24px;border-radius:30px}
-}
+.contact-box h2,.contact-box p,.contact-links{position:relative;z-index:1}.contact-box p{color:#c7d2e3;font-size:18px;max-width:680px}
+.contact-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}.contact-links a{padding:14px 19px;border-radius:999px;background:#fff;color:var(--ink);font-weight:950}.contact-links a:first-child{background:var(--orange);color:#fff}
+footer.site{background:var(--ink);color:#aebdd2;padding:34px 0}.footer-row{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}.footer-row b{color:#fff}.footer-links{display:flex;gap:22px;font-weight:800}
+.whats{position:fixed;right:18px;bottom:18px;z-index:60;background:#22c55e;color:#fff;font-weight:950;padding:14px 18px;border-radius:999px;box-shadow:var(--shadow)}
+@media(max-width:980px){.hero-grid,.about-grid{grid-template-columns:1fr}.collage{max-width:680px}.services,.gallery,.industry-grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}
+.case,.case:nth-child(even){grid-template-columns:1fr}.case:nth-child(even) .case-img{order:0}.quote-grid{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:16px}}
+@media(max-width:720px){.wrap{width:calc(100% - 28px)}section{padding:72px 0}.menu{display:none;position:absolute;top:72px;left:14px;right:14px;padding:20px;background:var(--ink2);border-radius:20px;flex-direction:column;align-items:stretch}
+.menu.open{display:flex}.menu-btn{display:block}.nav-cta{text-align:center}.hero{padding-top:118px}.collage{min-height:500px}.browser{width:88%}.browser img{height:260px}.phone{width:46%;bottom:8px}.phone img{height:235px}.float-note{display:none}
+.services,.gallery,.industry-grid,.steps,.faq-list{grid-template-columns:1fr}.case-img{min-height:280px}.case-body{padding:30px 24px}.stats{grid-template-columns:1fr 1fr}.journey{grid-template-columns:1fr 1fr;gap:24px}.about-panel{min-height:460px}.contact-box{padding:38px 24px;border-radius:30px}.whats{right:12px;bottom:12px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Davidson Oliveira","jobTitle":"Programador de Manutenção Pleno e Engenheiro de Software","email":"mailto:davidson@davidev.tec.br","url":"https://davidev.tec.br/","sameAs":["https://www.linkedin.com/in/davidson-desenvolvedor/","https://github.com/dev-davidson"],"address":{"@type":"PostalAddress","addressLocality":"Ipatinga","addressRegion":"MG","addressCountry":"BR"}}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Davidson Oliveira — Sites, Sistemas e Automação","email":"mailto:davidson@davidev.tec.br","url":"https://davidev.tec.br/","sameAs":["https://www.linkedin.com/in/davidson-desenvolvedor/","https://github.com/dev-davidson"],"address":{"@type":"PostalAddress","addressLocality":"Ipatinga","addressRegion":"MG","addressCountry":"BR"}}
 </script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="#inicio"><img src="images/bg/logo1.png" alt="Logotipo DO"><span>Davidson Oliveira<small>Portfólio</small></span></a>
-    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false">☰</button>
-    <nav class="menu" aria-label="Navegação principal">
-      <a href="#projetos">Projetos</a><a href="#galeria">Galeria</a><a href="#areas">O que construo</a><a href="#sobre">Sobre</a>
-      <a class="nav-cta" href="#contato">Contato</a>
-    </nav>
-  </div>
-</header>
+<header><div class="wrap nav">
+<a class="brand" href="#inicio"><img src="images/bg/logo1.png" alt="Logotipo DO"><span>Davidson Oliveira<small>Sites • Sistemas • Automação</small></span></a>
+<button class="menu-btn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+<nav class="menu"><a href="#servicos">Serviços</a><a href="#trabalhos">Trabalhos</a><a href="#depoimentos">Depoimentos</a><a href="#sobre">Sobre</a><a class="nav-cta" href="https://wa.me/5531993079970?text=Ol%C3%A1%2C%20Davidson!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento</a></nav>
+</div></header>
 
 <main id="conteudo">
-<section class="hero" id="inicio">
-  <div class="wrap hero-grid">
-    <div>
-      <span class="eyebrow"><i></i> PCM • Python • Software</span>
-      <h1>Manutenção que vira <span class="accent">decisão</span>, dados que viram <span class="teal">produto</span>.</h1>
-      <p>Sou Davidson Oliveira. Uno experiência real de chão de fábrica com Python, dashboards e desenvolvimento web para criar ferramentas úteis para a rotina industrial.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#projetos">Ver projetos em destaque ↓</a>
-        <a class="btn btn-ghost" href="https://github.com/dev-davidson" target="_blank" rel="noopener">GitHub ↗</a>
-      </div>
-      <div class="hero-meta"><span>📍 Ipatinga — MG</span><span>⚙️ PCM e Indústria 4.0</span><span>🎓 MBA UTFPR</span></div>
-    </div>
-    <div class="showcase" aria-label="Prévia visual de dashboard de manutenção">
-      <div class="dash">
-        <div class="dash-top"><b>PCM em números</b><span>VISÃO OPERACIONAL</span></div>
-        <div class="kpis">
-          <div class="kpi"><small>MTBF</small><strong>128h</strong><em>▲ evolução</em></div>
-          <div class="kpi"><small>Disponibilidade</small><strong>94%</strong><em>▲ controle</em></div>
-          <div class="kpi"><small>Aderência</small><strong>87%</strong><em>▲ planejamento</em></div>
-        </div>
-        <div class="chart">
-          <div class="chart-head"><span>Ordens e indicadores</span><span>Python • Dados</span></div>
-          <div class="bars"><i style="height:38%"></i><i style="height:56%"></i><i style="height:44%"></i><i style="height:72%"></i><i style="height:61%"></i><i style="height:84%"></i><i style="height:69%"></i><i style="height:96%"></i></div>
-        </div>
-      </div>
-      <div class="float-tag">Do problema real<br>à ferramenta pronta</div>
-      <div class="float-card"><img src="images/portfolio/11.png" alt="Projeto JR Canais Entretenimento"><div><b>Projetos web</b><span>Sites, sistemas e experiências digitais</span></div></div>
-    </div>
-  </div>
-</section>
+<section class="hero" id="inicio"><div class="wrap hero-grid">
+<div>
+<span class="eyebrow"><i></i> Sites • Sistemas • Automação</span>
+<h1>Seu negócio com uma presença digital <span class="accent">profissional</span> e ferramentas que <span class="teal">facilitam o dia a dia</span>.</h1>
+<p>Crio sites, lojas virtuais, sistemas e automações para empresas e profissionais que querem vender, atender melhor e organizar a rotina — sem complicação e sem você precisar entender de tecnologia.</p>
+<div class="hero-actions">
+<a class="btn btn-primary" href="https://wa.me/5531993079970?text=Ol%C3%A1%2C%20Davidson!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp ↗</a>
+<a class="btn btn-ghost" href="#trabalhos">Ver trabalhos ↓</a>
+</div>
+<div class="hero-proof"><span>✓ Funciona no celular</span><span>✓ Atendimento direto comigo</span><span>✓ Ipatinga e online</span></div>
+</div>
+<div class="collage" aria-label="Exemplos de sites criados">
+<div class="browser"><div class="browser-bar"><i></i><i></i><i></i></div><img src="images/portfolio/10.jpg" alt="Site DevStack Tecnologias"></div>
+<div class="phone"><img src="images/portfolio/6.jpg" alt="Site Melhor Amigo para pet shop"></div>
+<div class="float-note">Para lojas, clínicas,<br>barbearias e empresas</div>
+</div>
+</div></section>
 
 <div class="marquee" aria-hidden="true"><div class="marquee-track">
-  <span>PCM ✦ Python ✦ Dashboards ✦ Automação ✦ Indústria 4.0 ✦ Análise de dados ✦ Software ✦</span>
-  <span>PCM ✦ Python ✦ Dashboards ✦ Automação ✦ Indústria 4.0 ✦ Análise de dados ✦ Software ✦</span>
+<span>Sites profissionais ✦ Lojas virtuais ✦ Agendamento ✦ Sistemas sob medida ✦ Automação ✦ WhatsApp ✦</span>
+<span>Sites profissionais ✦ Lojas virtuais ✦ Agendamento ✦ Sistemas sob medida ✦ Automação ✦ WhatsApp ✦</span>
 </div></div>
 
-<section id="projetos">
-  <div class="wrap">
-    <div class="section-head">
-      <div><span class="kicker">Trabalhos em destaque</span><h2>Projetos primeiro.<br>História depois.</h2></div>
-      <p>Três frentes que mostram meu jeito de trabalhar: entender a operação, organizar os dados e entregar uma ferramenta simples de usar.</p>
-    </div>
-    <div class="cases">
-      <article class="case">
-        <div class="case-visual"><div class="case-num">01</div>
-          <div class="mini-dash"><h3>Ordens de manutenção</h3>
-            <div class="order"><span>Preventiva programada</span><b class="status">Em dia</b></div>
-            <div class="order"><span>Corretiva prioritária</span><b class="status warn">Acompanhar</b></div>
-            <div class="order"><span>Histórico e anotações</span><b class="status">Salvos</b></div>
-            <div class="order"><span>Backup dos dados</span><b class="status">JSON</b></div>
-          </div>
-        </div>
-        <div class="case-body"><span class="tag">Aplicação • PWA • PCM</span>
-          <h3>PCM Pro</h3>
-          <p>Aplicação instalável para acompanhar ordens de manutenção, anotações e histórico — inclusive offline depois do primeiro acesso.</p>
-          <ul class="deliveries"><li>Funciona no celular e no computador</li><li>Backup e restauração em JSON</li><li>Lembretes para proteger os dados</li></ul>
-          <div class="case-links"><a class="link-btn" href="https://dev-davidson.github.io/pcm-pro/" target="_blank" rel="noopener">Abrir projeto ↗</a><a class="link-btn light" href="https://github.com/dev-davidson/pcm-pro" target="_blank" rel="noopener">Ver código</a></div>
-        </div>
-      </article>
+<section id="servicos"><div class="wrap">
+<div class="section-head"><div><span class="kicker">Serviços</span><h2>O que eu posso<br>criar para você.</h2></div>
+<p>Você me conta o problema ou a ideia. Eu cuido da parte técnica e entrego uma solução clara, bonita e fácil de usar.</p></div>
+<div class="services">
+<article class="service"><div class="icon">🌐</div><h3>Sites profissionais</h3><p>Para apresentar sua empresa, seus serviços e seus contatos com confiança, no celular e no computador.</p><span>Empresas • Profissionais • Serviços</span></article>
+<article class="service"><div class="icon">🛍️</div><h3>Lojas e catálogos</h3><p>Produtos organizados para o cliente ver, escolher e chamar você no WhatsApp para comprar.</p><span>Roupas • Calçados • Produtos</span></article>
+<article class="service"><div class="icon">📅</div><h3>Agendamento e atendimento</h3><p>Páginas e ferramentas para organizar horários, serviços, clientes e pedidos sem depender só de mensagens soltas.</p><span>Barbearias • Clínicas • Beleza</span></article>
+<article class="service"><div class="icon">🧩</div><h3>Sistemas sob medida</h3><p>Cadastros, controles, relatórios e telas feitas para a rotina real da sua empresa.</p><span>Gestão • Cadastros • Relatórios</span></article>
+<article class="service"><div class="icon">⚡</div><h3>Automação de tarefas</h3><p>Menos copiar e colar, menos planilha confusa e mais tempo para atender e vender.</p><span>Planilhas • Relatórios • Processos</span></article>
+<article class="service"><div class="icon">🛠️</div><h3>Melhorias e suporte</h3><p>Atualizações, novas páginas, ajustes visuais e evolução do seu site ou sistema depois da entrega.</p><span>Atualização • Evolução • Suporte</span></article>
+</div>
+<div class="segments"><span>Lojas de roupas e calçados</span><span>Barbearias</span><span>Clínicas</span><span>Restaurantes</span><span>Pet shops</span><span>Prestadores de serviço</span><span>Empresas</span><span>Indústria</span></div>
+</div></section>
 
-      <article class="case">
-        <div class="case-visual"><div class="case-num">02</div>
-          <div class="code"><span class="w">ordens</span> = carregar_dados()<br><span class="y">indicadores</span> = calcular(ordens)<br><br>mtbf • mttr • backlog<br>aderência • eficiência HH<br><span class="o">dashboard.gerar()</span></div>
-        </div>
-        <div class="case-body"><span class="tag">Python • pandas • Dados</span>
-          <h3>PCM Dashboard com Python</h3>
-          <p>Análise de ordens de manutenção transformada em indicadores claros para enxergar perdas, gargalos e prioridades.</p>
-          <ul class="deliveries"><li>MTBF, MTTR e disponibilidade</li><li>Backlog e preventiva × corretiva</li><li>Leitura visual para tomada de decisão</li></ul>
-          <div class="case-links"><a class="link-btn" href="https://github.com/dev-davidson/pcm-dashboard-python" target="_blank" rel="noopener">Ver no GitHub ↗</a></div>
-        </div>
-      </article>
+<section class="works" id="trabalhos"><div class="wrap">
+<div class="section-head"><div><span class="kicker">Trabalhos</span><h2>Projetos reais,<br>para negócios reais.</h2></div>
+<p>Veja exemplos de sites e sistemas criados para apresentar empresas, vender produtos e facilitar o atendimento.</p></div>
+<div class="cases">
+<article class="case"><div class="case-img"><img src="images/portfolio/11.png" alt="JR Canais Entretenimento"></div>
+<div class="case-body"><span class="tag">Site • Entretenimento</span><h3>JR Canais</h3><p>Página para apresentar canais ao vivo e conteúdo sob demanda, com caminho direto para o cliente conhecer e contratar.</p>
+<ul class="deliveries"><li>Apresentação clara do serviço</li><li>Visual chamativo para o público</li><li>Contato facilitado</li></ul>
+<div class="case-links"><a class="link-btn" href="https://jrcanais.netlify.app/" target="_blank" rel="noopener">Abrir site ↗</a></div></div></article>
 
-      <article class="case">
-        <div class="case-visual"><div class="case-num">03</div>
-          <div class="metric-grid">
-            <div class="metric"><small>MTBF</small><strong>128h</strong><span>confiabilidade</span></div>
-            <div class="metric"><small>MTTR</small><strong>4,2h</strong><span>reparo</span></div>
-            <div class="metric"><small>Disponibilidade</small><strong>94%</strong><span>operação</span></div>
-            <div class="metric"><small>Aderência</small><strong>87%</strong><span>planejamento</span></div>
-          </div>
-        </div>
-        <div class="case-body"><span class="tag">Dashboard • Indicadores</span>
-          <h3>Métricas de Manutenção</h3>
-          <p>Visualização web dos principais indicadores da manutenção, pensada para leitura rápida por quem precisa agir.</p>
-          <ul class="deliveries"><li>Indicadores organizados por importância</li><li>Interface direta, sem excesso de informação</li><li>Base para relatórios e reuniões de PCM</li></ul>
-          <div class="case-links"><a class="link-btn" href="https://github.com/dev-davidson/metricas-manutencao" target="_blank" rel="noopener">Ver no GitHub ↗</a></div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
+<article class="case"><div class="case-img"><img src="images/bg/bg.jpg" alt="DR3D Studio"></div>
+<div class="case-body"><span class="tag">Site • Produtos • WhatsApp</span><h3>DR3D Studio</h3><p>Página para divulgar produtos de impressão 3D, explicar como encomendar e levar o cliente direto para o WhatsApp.</p>
+<ul class="deliveries"><li>Produtos em destaque</li><li>Explicação simples do pedido</li><li>Botão direto de contato</li></ul>
+<div class="case-links"><a class="link-btn" href="https://dr3d-studio.netlify.app/" target="_blank" rel="noopener">Abrir site ↗</a></div></div></article>
 
-<section class="gallery-section" id="galeria">
-  <div class="wrap">
-    <div class="section-head">
-      <div><span class="kicker">Galeria de trabalhos</span><h2>Mais projetos,<br>menos texto.</h2></div>
-      <p>Sites, lojas, sistemas e conceitos que fazem parte da minha trajetória como desenvolvedor.</p>
-    </div>
-    <div class="filters" aria-label="Filtrar projetos">
-      <button class="filter active" data-filter="all">Todos</button>
-      <button class="filter" data-filter="web">Sites e lojas</button>
-      <button class="filter" data-filter="sistema">Sistemas e conceitos</button>
-    </div>
-    <div class="gallery">
-      <a class="project" data-cat="web" href="https://jrcanais.netlify.app/" target="_blank" rel="noopener"><img src="images/portfolio/11.png" alt="JR Canais Entretenimento"><span class="project-arrow">↗</span><div class="project-info"><small>Site • Entretenimento</small><h3>JR Canais</h3><p>Canais ao vivo e conteúdo sob demanda.</p></div></a>
-      <a class="project" data-cat="web" href="https://dr3d-studio.netlify.app/" target="_blank" rel="noopener"><img src="images/bg/bg.jpg" alt="DR3D Studio"><span class="project-arrow">↗</span><div class="project-info"><small>Site • Impressão 3D</small><h3>DR3D Studio</h3><p>Produtos, encomendas e contato pelo WhatsApp.</p></div></a>
-      <article class="project" data-cat="web"><img src="images/portfolio/10.jpg" alt="DevStack Tecnologias"><div class="project-info"><small>Site institucional</small><h3>DevStack Tecnologias</h3><p>Empresa de tecnologia e desenvolvimento.</p></div></article>
-      <a class="project" data-cat="web" href="https://github.com/dev-davidson/cupcakes-crazy" target="_blank" rel="noopener"><img src="images/portfolio/1.jpg" alt="Cupcake Crazy"><span class="project-arrow">↗</span><div class="project-info"><small>E-commerce</small><h3>Cupcake Crazy</h3><p>Apresentação e venda de cupcakes artesanais.</p></div></a>
-      <article class="project" data-cat="web"><img src="images/portfolio/2.jpg" alt="DPO Host"><div class="project-info"><small>Site institucional</small><h3>DPO Host</h3><p>Empresa de hospedagem web.</p></div></article>
-      <a class="project" data-cat="sistema" href="https://github.com/dev-davidson/site-EchoGuard" target="_blank" rel="noopener"><img src="images/portfolio/3.jpg" alt="EchoGuard"><span class="project-arrow">↗</span><div class="project-info"><small>Conceito • Segurança</small><h3>EchoGuard</h3><p>Autenticação por voz.</p></div></a>
-      <a class="project" data-cat="web" href="https://github.com/dev-davidson/Site-pousada-secreta" target="_blank" rel="noopener"><img src="images/portfolio/4.jpg" alt="Pousada Secreta"><span class="project-arrow">↗</span><div class="project-info"><small>Turismo • Reservas</small><h3>Pousada Secreta</h3><p>Apresentação de pousada e reservas.</p></div></a>
-      <a class="project" data-cat="web" href="https://github.com/dev-davidson/Site-AquaProTech" target="_blank" rel="noopener"><img src="images/portfolio/5.jpg" alt="AquaProTech"><span class="project-arrow">↗</span><div class="project-info"><small>Serviços automotivos</small><h3>AquaProTech</h3><p>Limpeza e estética automotiva.</p></div></a>
-      <a class="project" data-cat="web" href="https://github.com/dev-davidson/petshop-melhor-amigo" target="_blank" rel="noopener"><img src="images/portfolio/6.jpg" alt="Melhor Amigo"><span class="project-arrow">↗</span><div class="project-info"><small>Landing page</small><h3>Melhor Amigo</h3><p>Pet shop, serviços e agendamento.</p></div></a>
-      <article class="project" data-cat="web"><img src="images/portfolio/7.jpg" alt="Oficina Automotiva"><div class="project-info"><small>Site institucional</small><h3>Oficina Automotiva</h3><p>Serviços e apresentação da oficina.</p></div></article>
-      <article class="project" data-cat="sistema"><img src="images/portfolio/8.PNG" alt="Sistema de Alunos"><div class="project-info"><small>Sistema</small><h3>Sistema de Alunos</h3><p>Cadastro e gerenciamento de alunos.</p></div></article>
-      <article class="project" data-cat="sistema"><img src="images/portfolio/9.jpg" alt="Banco Digital"><div class="project-info"><small>Interface • Fintech</small><h3>Banco Digital</h3><p>Plataforma bancária digital.</p></div></article>
-    </div>
-  </div>
-</section>
+<article class="case"><div class="case-img"><img src="images/portfolio/1.jpg" alt="Cupcake Crazy"></div>
+<div class="case-body"><span class="tag">Loja • Alimentação</span><h3>Cupcake Crazy</h3><p>Loja virtual para apresentar cupcakes artesanais de forma bonita e facilitar a escolha do cliente.</p>
+<ul class="deliveries"><li>Produtos com visual atrativo</li><li>Navegação simples</li><li>Experiência pensada para compra</li></ul>
+<div class="case-links"><a class="link-btn light" href="#contato">Quero algo parecido</a></div></div></article>
+</div>
 
-<section class="build" id="areas">
-  <div class="wrap">
-    <div class="section-head">
-      <div><span class="kicker">O que eu construo</span><h2>Quatro frentes.<br>Um objetivo: facilitar.</h2></div>
-      <p>Não é uma lista de cursos. É o que aparece nos projetos: operação, dado, automação e produto.</p>
-    </div>
-    <div class="build-grid">
-      <article class="build-card"><div class="icon">⚙</div><h3>PCM organizado</h3><p>Ordens, backlog, preventivas, corretivas e programação da manutenção.</p><span>TOTVS • Engeman • Planejamento</span></article>
-      <article class="build-card"><div class="icon">▥</div><h3>Indicadores claros</h3><p>MTBF, MTTR, disponibilidade, aderência, eficiência HH e Pareto.</p><span>Dashboards • Power BI • Relatórios</span></article>
-      <article class="build-card"><div class="icon">Py</div><h3>Python e automação</h3><p>Tratamento de bases, cálculos repetitivos e geração automática de relatórios.</p><span>Python • pandas • Excel</span></article>
-      <article class="build-card"><div class="icon">&lt;/&gt;</div><h3>Software e web</h3><p>Aplicações responsivas, PWA e sites que resolvem um problema concreto.</p><span>HTML • CSS • JavaScript • GitHub</span></article>
-    </div>
-  </div>
-</section>
+<div class="filters" aria-label="Filtrar outros trabalhos">
+<button class="filter active" data-filter="all">Todos</button><button class="filter" data-filter="site">Sites</button><button class="filter" data-filter="sistema">Sistemas</button>
+</div>
+<div class="gallery">
+<article class="project" data-cat="site"><img src="images/portfolio/10.jpg" alt="DevStack Tecnologias"><div class="project-info"><small>Site institucional</small><h3>DevStack Tecnologias</h3><p>Empresa de tecnologia e desenvolvimento.</p></div></article>
+<article class="project" data-cat="site"><img src="images/portfolio/2.jpg" alt="DPO Host"><div class="project-info"><small>Site institucional</small><h3>DPO Host</h3><p>Empresa de hospedagem web.</p></div></article>
+<article class="project" data-cat="sistema"><img src="images/portfolio/3.jpg" alt="EchoGuard"><div class="project-info"><small>Sistema • Segurança</small><h3>EchoGuard</h3><p>Conceito de autenticação por voz.</p></div></article>
+<article class="project" data-cat="site"><img src="images/portfolio/4.jpg" alt="Pousada Secreta"><div class="project-info"><small>Turismo • Reservas</small><h3>Pousada Secreta</h3><p>Apresentação de pousada e reservas.</p></div></article>
+<article class="project" data-cat="site"><img src="images/portfolio/5.jpg" alt="AquaProTech"><div class="project-info"><small>Serviços automotivos</small><h3>AquaProTech</h3><p>Limpeza e estética automotiva.</p></div></article>
+<article class="project" data-cat="site"><img src="images/portfolio/6.jpg" alt="Melhor Amigo"><div class="project-info"><small>Pet shop</small><h3>Melhor Amigo</h3><p>Serviços e agendamento online.</p></div></article>
+<article class="project" data-cat="site"><img src="images/portfolio/7.jpg" alt="Oficina Automotiva"><div class="project-info"><small>Site institucional</small><h3>Oficina Automotiva</h3><p>Serviços e apresentação da oficina.</p></div></article>
+<article class="project" data-cat="sistema"><img src="images/portfolio/8.PNG" alt="Sistema de Alunos"><div class="project-info"><small>Sistema</small><h3>Sistema de Alunos</h3><p>Cadastro e gerenciamento de alunos.</p></div></article>
+<article class="project" data-cat="sistema"><img src="images/portfolio/9.jpg" alt="Banco Digital"><div class="project-info"><small>Sistema • Finanças</small><h3>Banco Digital</h3><p>Interface para plataforma bancária.</p></div></article>
+</div>
+</div></section>
 
-<section id="sobre">
-  <div class="wrap about-grid">
-    <div class="about-photo"><img src="images/bg/bg.jpg" alt="Ambiente de trabalho e tecnologia"><div class="about-caption"><b>Do problema real à ferramenta pronta.</b><span>Software prático, claro e útil.</span></div></div>
-    <div class="about-copy">
-      <span class="kicker">Sobre mim</span>
-      <h2>Eu construo software para resolver problemas reais.</h2>
-      <p>Sou programador e Engenheiro de Software. Minha trajetória foi construída criando sites, sistemas, automações e aplicações com dados — sempre com foco em transformar uma necessidade prática em uma ferramenta simples de usar.</p>
-      <div class="stats">
-        <div class="stat"><strong>15</strong><span>projetos neste portfólio</span></div>
-        <div class="stat"><strong>Python</strong><span>dados e automação</span></div>
-        <div class="stat"><strong>Web + PWA</strong><span>sites e aplicações</span></div>
-      </div>
-      <div class="journey">
-        <div><b>Sites e interfaces</b><span>Páginas institucionais, landing pages e experiências digitais</span></div>
-        <div><b>Sistemas e e-commerce</b><span>Cadastros, lojas, reservas e ferramentas de gestão</span></div>
-        <div><b>Python e dados</b><span>Dashboards, indicadores, relatórios e automação de tarefas</span></div>
-        <div><b>Aplicações e PCM 4.0</b><span>Apps instaláveis e soluções para a rotina da manutenção</span></div>
-      </div>
-      <div class="education"><span>Python e pandas</span><span>HTML • CSS • JavaScript</span><span>Dashboards</span><span>Automação</span><span>GitHub</span></div>
-    </div>
-  </div>
-</section>
+<section class="process"><div class="wrap">
+<div class="section-head"><div><span class="kicker">Como funciona</span><h2>Simples do começo<br>à entrega.</h2></div>
+<p>Você não precisa chegar com tudo pronto nem entender de tecnologia. A gente organiza a ideia juntos.</p></div>
+<div class="steps">
+<article class="step"><b>01</b><h3>Conversa</h3><p>Você me conta o que precisa: site, loja, sistema ou automação.</p></article>
+<article class="step"><b>02</b><h3>Proposta clara</h3><p>Eu explico o que será feito, o prazo e o investimento, sem termos complicados.</p></article>
+<article class="step"><b>03</b><h3>Criação</h3><p>Você acompanha, pede ajustes e vê o projeto ganhar forma.</p></article>
+<article class="step"><b>04</b><h3>Entrega e suporte</h3><p>Projeto no ar, orientação de uso e possibilidade de evoluir depois.</p></article>
+</div>
+</div></section>
 
-<section class="quotes">
-  <div class="wrap">
-    <div class="section-head"><div><span class="kicker">Reconhecimento</span><h2>Quem trabalhou comigo, conta.</h2></div></div>
-    <div class="quote-grid">
-      <article class="quote"><div class="mark">“</div><p>Desenvolveu nosso site institucional com grande profissionalismo, entendeu nossas necessidades e entregou com qualidade dentro do prazo.</p><footer><img src="images/testimonial/1.png" alt=""><div><b>DevStack Tecnologias</b><span>Site institucional</span></div></footer></article>
-      <article class="quote"><div class="mark">“</div><p>Excelente trabalho no desenvolvimento do nosso site, com conhecimento técnico e capacidade de resolver problemas complexos.</p><footer><img src="images/testimonial/2.png" alt=""><div><b>JR Canais</b><span>Site de entretenimento</span></div></footer></article>
-      <article class="quote"><div class="mark">“</div><p>Contratei para um projeto de e-commerce e fiquei impressionado com a qualidade do código e a atenção aos detalhes.</p><footer><img src="images/testimonial/3.png" alt=""><div><b>Carlos Mendes</b><span>Projeto de e-commerce</span></div></footer></article>
-    </div>
-  </div>
-</section>
+<section class="quotes" id="depoimentos"><div class="wrap">
+<div class="section-head"><div><span class="kicker">Depoimentos</span><h2>Quem contratou,<br>conta como foi.</h2></div></div>
+<div class="quote-grid">
+<article class="quote"><div class="mark">“</div><p>Desenvolveu nosso site institucional com grande profissionalismo, entendeu nossas necessidades e entregou com qualidade dentro do prazo.</p><footer><img src="images/testimonial/1.png" alt=""><div><b>DevStack Tecnologias</b><span>Site institucional</span></div></footer></article>
+<article class="quote"><div class="mark">“</div><p>Excelente trabalho no desenvolvimento do nosso site, com conhecimento técnico e capacidade de resolver problemas complexos.</p><footer><img src="images/testimonial/2.png" alt=""><div><b>JR Canais</b><span>Site de entretenimento</span></div></footer></article>
+<article class="quote"><div class="mark">“</div><p>Contratei para um projeto de e-commerce e fiquei impressionado com a qualidade e a atenção aos detalhes.</p><footer><img src="images/testimonial/3.png" alt=""><div><b>Carlos Mendes</b><span>Projeto de e-commerce</span></div></footer></article>
+</div>
+</div></section>
 
-<section class="contact" id="contato">
-  <div class="wrap"><div class="contact-box">
-    <span class="kicker" style="color:#ffc531">Vamos conversar</span>
-    <h2>Tem um processo de manutenção ou um projeto para tirar do papel?</h2>
-    <p>Me chama para falar de PCM, dados, automação, software ou uma ideia que ainda está só na planilha.</p>
-    <div class="contact-links">
-      <a href="https://wa.me/5531993079970" target="_blank" rel="noopener">WhatsApp ↗</a>
-      <a href="mailto:davidson@davidev.tec.br">davidson@davidev.tec.br</a>
-      <a href="https://www.linkedin.com/in/davidson-desenvolvedor/" target="_blank" rel="noopener">LinkedIn ↗</a>
-      <a href="https://github.com/dev-davidson" target="_blank" rel="noopener">GitHub ↗</a>
-    </div>
-  </div></div>
-</section>
+<section class="industry"><div class="wrap">
+<div class="section-head"><div><span class="kicker">Também para empresas</span><h2>Sistemas e automações<br>para organizar a operação.</h2></div>
+<p>Além de sites para comércios e serviços, também crio ferramentas para empresas que precisam controlar processos, relatórios e indicadores.</p></div>
+<div class="industry-grid">
+<article class="industry-card"><small>Aplicação instalável</small><h3>PCM Pro</h3><p>Controle de ordens de manutenção, anotações e histórico no celular ou computador, com backup dos dados.</p><a href="https://dev-davidson.github.io/pcm-pro/" target="_blank" rel="noopener">Conhecer o projeto ↗</a></article>
+<article class="industry-card"><small>Relatórios e indicadores</small><h3>Dashboards de gestão</h3><p>Informações organizadas em telas claras para acompanhar resultados e tomar decisões sem depender de planilhas confusas.</p><a href="#contato">Pedir uma solução parecida</a></article>
+<article class="industry-card"><small>Automação</small><h3>Menos tarefa repetitiva</h3><p>Relatórios e controles gerados com menos trabalho manual, mais rapidez e menos erro de copiar e colar.</p><a href="#contato">Conversar sobre automação</a></article>
+</div>
+</div></section>
+
+<section id="sobre"><div class="wrap about-grid">
+<div class="about-panel"><img src="images/bg/logo1.png" alt="Logotipo Davidson Oliveira"><h3>Do problema real à ferramenta pronta.</h3><p>Atendimento direto, linguagem simples e foco no resultado para o seu negócio.</p></div>
+<div class="about-copy">
+<span class="kicker">Sobre mim</span>
+<h2>Eu construo software para resolver problemas reais.</h2>
+<p>Sou programador e Engenheiro de Software. Minha trajetória foi construída criando sites, sistemas, automações e aplicações com dados — sempre com foco em transformar uma necessidade prática em uma ferramenta simples de usar.</p>
+<div class="stats">
+<div class="stat"><strong>15</strong><span>projetos neste portfólio</span></div>
+<div class="stat"><strong>Sites</strong><span>lojas e páginas profissionais</span></div>
+<div class="stat"><strong>Sistemas</strong><span>gestão e automação</span></div>
+</div>
+<div class="journey">
+<div><b>Sites e interfaces</b><span>Páginas institucionais, landing pages e experiências digitais</span></div>
+<div><b>Sistemas e e-commerce</b><span>Cadastros, lojas, reservas e ferramentas de gestão</span></div>
+<div><b>Dados e automação</b><span>Dashboards, indicadores, relatórios e automação de tarefas</span></div>
+<div><b>Aplicações sob medida</b><span>Apps instaláveis e soluções para rotinas específicas</span></div>
+</div>
+<div class="chips"><span>Atendimento direto</span><span>Linguagem simples</span><span>Funciona no celular</span><span>Ipatinga/MG e online</span></div>
+</div>
+</div></section>
+
+<section class="faq"><div class="wrap">
+<div class="section-head"><div><span class="kicker">Dúvidas frequentes</span><h2>Antes de pedir<br>o orçamento.</h2></div></div>
+<div class="faq-list">
+<article class="faq-item"><h3>Preciso entender de tecnologia?</h3><p>Não. Você explica o que precisa para o seu negócio e eu traduzo isso para a solução, em linguagem simples.</p></article>
+<article class="faq-item"><h3>O site funciona no celular?</h3><p>Sim. O projeto é pensado primeiro para quem acessa pelo celular, que é onde a maioria dos clientes está.</p></article>
+<article class="faq-item"><h3>Consigo receber pedidos pelo WhatsApp?</h3><p>Sim. Posso organizar produtos, serviços e botões para o cliente chamar você direto no WhatsApp.</p></article>
+<article class="faq-item"><h3>Você faz sistema para minha empresa?</h3><p>Sim. Cadastros, controles, relatórios e automações podem ser feitos sob medida para a sua rotina.</p></article>
+</div>
+</div></section>
+
+<section class="contact" id="contato"><div class="wrap"><div class="contact-box">
+<span class="kicker" style="color:#ffc531">Vamos conversar</span>
+<h2>Quer um site, uma loja ou um sistema para o seu negócio?</h2>
+<p>Me chama no WhatsApp e me conta sua ideia. Eu te respondo com os próximos passos e um orçamento sem compromisso.</p>
+<div class="contact-links">
+<a href="https://wa.me/5531993079970?text=Ol%C3%A1%2C%20Davidson!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp ↗</a>
+<a href="mailto:davidson@davidev.tec.br">davidson@davidev.tec.br</a>
+<a href="https://www.linkedin.com/in/davidson-desenvolvedor/" target="_blank" rel="noopener">LinkedIn ↗</a>
+</div>
+</div></div></section>
 </main>
 
 <footer class="site"><div class="wrap footer-row">
-  <div><b>Davidson Oliveira</b><br>PCM, Python, dados e software — Ipatinga/MG</div>
-  <div class="footer-links"><a href="#projetos">Projetos</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div>
+<div><b>Davidson Oliveira</b><br>Sites, sistemas e automação — Ipatinga/MG</div>
+<div class="footer-links"><a href="#servicos">Serviços</a><a href="#trabalhos">Trabalhos</a><a href="#sobre">Sobre</a><a href="#contato">Orçamento</a></div>
 </div></footer>
+<a class="whats" href="https://wa.me/5531993079970?text=Ol%C3%A1%2C%20Davidson!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">WhatsApp ↗</a>
 
 <script>
 const btn=document.querySelector('.menu-btn'),menu=document.querySelector('.menu');
 btn.addEventListener('click',()=>{const open=menu.classList.toggle('open');btn.setAttribute('aria-expanded',open)});
 menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('open')));
 document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{
-  document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));
-  button.classList.add('active');
-  const f=button.dataset.filter;
-  document.querySelectorAll('.project').forEach(card=>card.hidden=f!=='all'&&card.dataset.cat!==f);
+document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));button.classList.add('active');
+const f=button.dataset.filter;document.querySelectorAll('.project').forEach(card=>card.hidden=f!=='all'&&card.dataset.cat!==f);
 }));
 </script>
 </body>
